@@ -13,9 +13,11 @@ include "../view/navbar.php";
             <div class="card col-lg-4 mx-auto">
 
               <div class="card-body px-5 py-5">
+                <?php require_once "../../inc/errors.php" ?>
+                                <?php require_once "../../inc/success.php" ?>
+
                 <h3 class="card-title text-left mb-3">Add Product</h3>
-                <form method="POST" action="addProduct.php" enctype="multipart/form-data">
-                  <div class="form-group">
+<form method="POST" action="/php-ecommerce-shop/admin/handle/addProduct.php" enctype="multipart/form-data">                  <div class="form-group">
                     <label>Category</label>
                     <input type="text" name="cat" class="form-control p_input">
                   </div>

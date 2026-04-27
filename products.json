@@ -1,0 +1,28 @@
+[
+    {
+        "cat": "Clothes",
+        "title": "col",
+        "desc": "aeh",
+        "price": "900",
+        "quantity": "9",
+        "image": "1777247149_download.jfif"
+    },
+    {
+        "cat": "Clothes",
+        "title": "col",
+        "desc": "aeh",
+        "price": "900",
+        "quantity": "9",
+        "image": "1777247197_download.jfif"
+    },
+    {
+        "id": "69eeddea16d96",
+        "cat": "phones",
+        "title": "iphone",
+        "desc": "iphone",
+        "price": 900,
+        "quantity": 9,
+        "image": "1777262057_11.png",
+        "created": "2026-04-27 03:54:18"
+    }
+]

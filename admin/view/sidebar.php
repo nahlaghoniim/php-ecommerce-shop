@@ -84,22 +84,43 @@
               <span class="menu-title">Add Categories</span>
             </a>
           </li>
-          <a class="nav-link"  href="addProduct.php" aria-expanded="false" aria-controls="ui-basic">
-          <li class="nav-item menu-items">
-              <span class="menu-icon">
-                <i class="mdi mdi-laptop"></i>
-              </span>
-              <span class="menu-title">All Products</span>
-              <i class="menu-arrow"></i>
-            </a>
-            <div class="collapse" id="ui-basic">
-              <ul class="nav flex-column sub-menu">
-                <li class="nav-item"> <a class="nav-link" href="pages/ui-features/buttons.html">Buttons</a></li>
-                <li class="nav-item"> <a class="nav-link" href="pages/ui-features/dropdowns.html">Dropdowns</a></li>
-                <li class="nav-item"> <a class="nav-link" href="pages/ui-features/typography.html">Typography</a></li>
-              </ul>
-            </div>
-          </li>
+
+  <!-- Add Products -->
+  <li class="nav-item menu-items">
+    <a class="nav-link" href="addProduct.php">
+      <span class="menu-icon">
+        <i class="mdi mdi-laptop"></i>
+      </span>
+      <span class="menu-title">Add Products</span>
+    </a>
+  </li>
+
+  <!-- All Products (Collapsible Menu) -->
+  <li class="nav-item menu-items">
+    <a class="nav-link" data-bs-toggle="collapse" href="#productsMenu" role="button" aria-expanded="false" aria-controls="productsMenu">
+      <span class="menu-icon">
+        <i class="mdi mdi-laptop"></i>
+      </span>
+      <span class="menu-title">All Products</span>
+      <i class="menu-arrow"></i>
+    </a>
+
+    <div class="collapse" id="productsMenu">
+      <ul class="nav flex-column sub-menu">
+        <li class="nav-item">
+          <a class="nav-link" href="allProducts.php">View All</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="editProduct.php">Edit Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="deleteProduct.php">Delete Products</a>
+        </li>
+      </ul>
+    </div>
+  </li>
+
+
           <li class="nav-item menu-items">
             <a class="nav-link" href="pages/forms/basic_elements.html">
               <span class="menu-icon">

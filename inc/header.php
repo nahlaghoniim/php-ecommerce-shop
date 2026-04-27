@@ -1,4 +1,8 @@
-<?php session_start(); ?>
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>   
 <!DOCTYPE html>
 <html lang="en">
 
@@ -49,17 +53,24 @@
             <li class="link">
                 <a href="contact.php">Contact</a>
             </li>
+            <?php if (isset($_SESSION['login'])): ?>
+              
+                <li class="link">
+                    <a href="logout.php">Logout</a>
+                </li>
+             <li class="link">
+                <a id="lg-cart" href="cart.php">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+            </li>
+<?php else: ?>
             <li class="link">
                 <a href="signup.php">signup</a>
             </li>
             <li class="link">
                 <a href="login.php">login</a>
             </li>
-            <li class="link">
-                <a id="lg-cart" href="cart.php">
-                    <i class="fas fa-shopping-cart"></i>
-                </a>
-            </li>
+           <?php endif; ?>
             <a href="#" id="close"><i class="fas fa-times"></i></a>
         </ul>
 
@@ -71,3 +82,4 @@
         <a href="#" id="bar"> <i class="fas fa-outdent"></i> </a>
     </div>
 </section>
+ 

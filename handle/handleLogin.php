@@ -18,14 +18,25 @@ if (isset($_POST['login'])) {
 
     if (!empty($errors)) {
         $_SESSION['errors'] = $errors;
-        $_SESSION['old'] = $_POST; // keep old input
-        header("location: ../login.php");
+        $_SESSION['old'] = $_POST;
+        header("Location: ../login.php");
         exit();
     }
 
-    if (!isset($_SESSION['users']) || empty($_SESSION['users'])) {
+ 
+    if ($login === "admin@email.com" && $password === "admin123") {
+        $_SESSION['login'] = true;
+        $_SESSION['role'] = 'admin';
+        $_SESSION['userName'] = "Admin";
+        $_SESSION['email'] = "admin@email.com";
+
+        header("Location: ../admin/view/layout.php");
+        exit(); 
+    }
+
+    if (empty($_SESSION['users'])) {
         $_SESSION['errors']['general'] = "No users found";
-        header("location: ../login.php");
+        header("Location: ../login.php");
         exit();
     }
 
@@ -40,22 +51,23 @@ if (isset($_POST['login'])) {
 
     if (!$foundUser) {
         $_SESSION['errors']['general'] = "Invalid credentials";
-        header("location: ../login.php");
+        header("Location: ../login.php");
         exit();
     }
 
     if (!password_verify($password, $foundUser['password'])) {
         $_SESSION['errors']['general'] = "Invalid credentials";
-        header("location: ../login.php");
+        header("Location: ../login.php");
         exit();
     }
 
     $_SESSION['login'] = true;
+    $_SESSION['role'] = 'user';
     $_SESSION['userName'] = $foundUser['username'];
     $_SESSION['email'] = $foundUser['email'];
 
     $_SESSION['success'] = "Welcome back " . $foundUser['username'] . "!";
 
-    header("location: ../shop.php");
+    header("Location: ../shop.php");
     exit();
 }

@@ -1,0 +1,34 @@
+[
+    {
+        "cat": "phones",
+        "title": "iphone",
+        "desc": "iphone",
+        "price": "234",
+        "quantity": "0",
+        "image": "1777246514_download.jfif"
+    },
+    {
+        "cat": "phones",
+        "title": "iphone",
+        "desc": "iiphone",
+        "price": "889",
+        "quantity": "90",
+        "image": "1777246567_download.jfif"
+    },
+    {
+        "cat": "phones",
+        "title": "phonphn",
+        "desc": "iphone",
+        "price": "900",
+        "quantity": "8",
+        "image": "1777246967_download.jfif"
+    },
+    {
+        "cat": "phones",
+        "title": "phonphn",
+        "desc": "iphone",
+        "price": "900",
+        "quantity": "8",
+        "image": "1777246972_download.jfif"
+    }
+]
